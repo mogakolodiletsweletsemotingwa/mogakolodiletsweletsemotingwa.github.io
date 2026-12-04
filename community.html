@@ -8,8 +8,28 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101f2c'/%3E%3Cpath d='M12 45V19l12 15 12-15v26M43 19v26h10' stroke='%23b6e0d2' stroke-width='4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="portfolio.css">
 <script>try{let t=localStorage.getItem('mlm-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
-<style>.camp-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.camp-gallery-card{border:1px solid var(--line);background:var(--surface);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}.camp-gallery-card a{display:block;background:var(--soft);overflow:hidden}.camp-gallery-card img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;transition:transform .2s}.camp-gallery-card a:hover img{transform:scale(1.015)}.camp-gallery-card figcaption{padding:18px 20px}.camp-gallery-card h3{font-size:17px;margin-bottom:5px}.camp-gallery-card p{font-size:14px}.camp-gallery-credit{font-size:12px;margin-top:20px}@media(max-width:900px){.camp-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.camp-gallery-grid{grid-template-columns:1fr}}</style></head>
-<body class="inner-page">
+<style>.camp-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.camp-gallery-card{border:1px solid var(--line);background:var(--surface);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}.camp-gallery-card a{display:block;background:var(--soft);overflow:hidden}.camp-gallery-card img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;transition:transform .2s}.camp-gallery-card a:hover img{transform:scale(1.015)}.camp-gallery-card figcaption{padding:18px 20px}.camp-gallery-card h3{font-size:17px;margin-bottom:5px}.camp-gallery-card p{font-size:14px}.camp-gallery-credit{font-size:12px;margin-top:20px}@media(max-width:900px){.camp-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.camp-gallery-grid{grid-template-columns:1fr}}
+/* Compact, photograph-led community feature panel */
+body.community-page{--camp-panel-start:#f8fbf9;--camp-panel-end:#d5eae4;--camp-panel-border:#c8ddd5;--camp-panel-accent:#176a59;--camp-photo-frame:#f3f8f5;--camp-hero-shadow:0 12px 32px #14273309}
+[data-theme=dark] body.community-page{--camp-panel-start:#192b31;--camp-panel-end:#203d38;--camp-panel-border:#39584e;--camp-panel-accent:#8bd7bb;--camp-photo-frame:#1a3032;--camp-hero-shadow:none}
+.community-page .community-hero{background:transparent;color:var(--ink);padding:34px 0 0}
+.community-page .community-hero-grid{width:calc(100% - 32px);max-width:calc(var(--max) - 32px);grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr);gap:clamp(24px,5vw,65px);padding:32px 46px;border:1px solid var(--camp-panel-border);border-radius:18px;background:radial-gradient(ellipse at 100% 100%,var(--camp-panel-end),transparent 72%),linear-gradient(120deg,var(--camp-panel-start),var(--camp-panel-end));box-shadow:var(--camp-hero-shadow)}
+.community-page .community-hero .eyebrow{color:var(--camp-panel-accent)}
+.community-page .community-hero .dot{background:var(--camp-panel-accent);box-shadow:0 0 0 4px var(--soft)}
+.community-page .community-hero h1{font-size:clamp(42px,5.3vw,66px);line-height:1.02;margin:15px 0 18px}
+.community-page .community-hero h1 span{color:var(--camp-panel-accent)}
+.community-page .community-lead{font-size:16px;color:var(--muted);max-width:510px}
+.community-page .community-theme{border-left:2px solid var(--camp-panel-accent);margin-top:20px;padding-left:14px}
+.community-page .community-theme span{color:var(--muted)}
+.community-page .community-theme strong{font-size:clamp(19px,2vw,24px);color:var(--camp-panel-accent)}
+.community-page .community-photo{max-width:280px;padding:7px;border-radius:11px;background:var(--camp-photo-frame);border:1px solid var(--camp-panel-border);box-shadow:var(--camp-hero-shadow);justify-self:end}
+.community-page .community-photo img{width:100%;height:auto;max-height:355px;object-fit:contain;background:transparent;border-radius:6px}
+.community-page .community-photo figcaption{color:var(--muted);padding:9px 5px 4px;font-size:11px}
+.community-page #organisation{padding-top:48px}
+@media(max-width:850px){.community-page .community-hero-grid{padding:26px 30px;gap:24px}.community-page .community-hero h1{font-size:clamp(40px,6vw,55px)}}
+@media(max-width:700px){.community-page .community-hero{padding-top:22px}.community-page .community-hero-grid{width:calc(100% - 32px);grid-template-columns:1fr;padding:25px 23px;gap:23px;border-radius:15px}.community-page .community-photo{justify-self:start;max-width:260px}.community-page .community-photo img{max-height:325px}.community-page #organisation{padding-top:35px}}
+</style></head>
+<body class="inner-page community-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><nav class="container" aria-label="Main navigation">
 <a class="brand" href="index.html"><span class="monogram">MLM</span><span class="brand-text"><strong>M. L. Motingwa</strong><small>Research &amp; Engineering</small></span></a>
