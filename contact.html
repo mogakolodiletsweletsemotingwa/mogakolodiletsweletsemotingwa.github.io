@@ -19,12 +19,15 @@ body.connect-page{background:radial-gradient(ellipse at 95% 15%,#d9ebe4 0%,trans
 .connect-card .connect-icon{width:54px;height:54px;background:#fff;border:1px solid var(--line);border-radius:11px;flex:none}.connect-card .connect-icon svg{display:block;width:30px;height:30px;max-width:100%;object-fit:contain}.connect-card .connect-icon-mail svg{width:34px;height:30px}
 
 /* Standalone Gmail brand mark without a surrounding badge. */
-.connect-card .connect-icon-mail{background:transparent;border:0;border-radius:0;box-shadow:none}.connect-card .connect-icon-mail svg{width:34px;height:auto;display:block}
+.connect-card .connect-icon-mail svg{width:34px;height:auto;display:block}
 
-.connect-card .connect-icon-mail{background:transparent;border:0;box-shadow:none}.connect-card .connect-icon-mail .gmail-official-mark{width:36px;height:auto;object-fit:contain}.connect-card .connect-icon-mail [hidden]{display:none!important}
+.connect-card .connect-icon-mail .gmail-official-mark{width:36px;height:auto;object-fit:contain}.connect-card .connect-icon-mail [hidden]{display:none!important}
 
 /* Consistent standalone brand marks; no external white tiles. */
 .connect-card .connect-icon{background:transparent;border:0;border-radius:0;box-shadow:none;width:54px;height:54px}.connect-card .connect-icon svg{width:36px;height:36px}.connect-card .connect-icon-mail svg{width:36px;height:auto}.connect-card .connect-icon-mail .gmail-official-mark{width:36px;height:auto}
+
+/* Match Gmail's white rounded-square frame to the other contact logos. */
+.connect-card .connect-icon-mail{background:#fff;border:1px solid var(--line);border-radius:11px;width:54px;height:54px;box-shadow:none}
 </style>
 </head>
 <body class="inner-page connect-page">
