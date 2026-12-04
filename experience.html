@@ -49,6 +49,14 @@ body.experience-page{--journey-paper:#f8fbfa;--journey-header-line:#bad4cd;--jou
 .journey-header-art{color:var(--journey-illustration);width:100%;max-width:340px;justify-self:end}.journey-header-art svg{display:block;width:100%;height:auto}
 @media(max-width:850px){.experience-page .journey-panel{grid-template-columns:minmax(0,1.6fr) minmax(150px,1fr);padding:25px 27px;gap:18px}}
 @media(max-width:600px){.experience-page .journey-intro>.container{padding-left:20px;padding-right:20px}.experience-page .journey-panel{grid-template-columns:1fr;gap:10px;padding:22px 20px;border-radius:5px 16px 16px 5px}.journey-header-art{max-width:230px;justify-self:end}.journey-header-art svg{max-height:125px}.experience-page .journey-panel h1{font-size:clamp(34px,9vw,44px)}}
+
+/* Harmonise the journey header with the surrounding page and chevron palette. */
+body.experience-page{--journey-paper:#d9ebe6;--journey-header-line:#8eb7ae;--journey-illustration:#176a59;--journey-blend:linear-gradient(112deg,#edf4f6a6 0%,#dcebe9a6 48%,#b6d7cd9c 100%);--journey-accent:#254c48}
+[data-theme=dark] body.experience-page{--journey-paper:#203c38;--journey-header-line:#41665e;--journey-illustration:#8bd7bb;--journey-blend:linear-gradient(112deg,#192c38b8 0%,#203b40b8 48%,#295249a6 100%);--journey-accent:#8bd7bb}
+.experience-page .journey-panel{background:var(--journey-blend);border:1px solid var(--journey-header-line);border-left:3px solid var(--journey-accent);border-radius:16px;box-shadow:none}
+.experience-page .journey-panel .journey-edition{border-color:var(--journey-header-line);background:transparent}
+.journey-header-art{opacity:.95}
+@media(max-width:600px){.experience-page .journey-panel{border-radius:13px}}
 </style>
 </head>
 <body class="inner-page experience-page">
